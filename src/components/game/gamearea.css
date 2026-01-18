@@ -1,0 +1,89 @@
+.gs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.underscore_font {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  max-width: 600px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 30px;
+  color: #d8ca0a;
+  text-shadow: 3px 2px 0 #000000;
+  word-wrap: break-word;
+}
+
+.level_font {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  text-align: center;
+  font-weight: bold;
+  color: #ff0000;
+  font-size: 20px;
+  word-wrap: break-word;
+  padding-top: 40px;
+}
+
+.monPicture {
+  display: flex;
+  justify-content: center;
+}
+
+.monsterImage {
+  width: 150px;
+  height: 150px;
+  height: auto;
+}
+
+.monsterImage.wrong {
+  filter: drop-shadow(0 0 10px darkred) drop-shadow(0 0 20px darkred)
+    drop-shadow(0 0 30px darkred);
+  transition: 0.2s;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  width: 200px;
+  height: 100px;
+}
+
+.generalFont {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  font-size: 3.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin: 0;
+  color: #0e8bb1;
+  text-shadow: 3px 2px 0 #000000;
+}
+
+.roundFont {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin: 0;
+  padding: 1rem 0;
+  color: #0e8bb1;
+  text-shadow: 3px 2px 0 #000000;
+}
+
+.btn {
+  padding: 18px 36px;
+  font-size: 1.4rem;
+  font-family: "Comic Sans MS", cursive;
+  cursor: pointer;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #bbcf08, #0044c2);
+  color: white;
+  box-shadow:
+    0 6px 0 #1a4fb3,
+    0 8px 20px rgba(45, 108, 223, 0.3);
+  transition: all 0.2s;
+  font-weight: bold;
+  letter-spacing: 1px;
+}

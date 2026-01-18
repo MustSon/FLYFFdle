@@ -1,0 +1,55 @@
+.scoreboard {
+  position: absolute;
+  left: 20px;
+  top: 200px;
+  width: 250px;
+  background: rgba(0, 0, 0, 0.7);
+  color: rgb(255, 255, 255);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.scoreboard h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.score-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.score-player {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 6px 8px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.current-player {
+  background: rgba(14, 139, 177, 0.5);
+}
+
+.player-rank {
+  width: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.player-name {
+  flex: 1;
+  margin-left: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.player-score {
+  width: 40px;
+  text-align: right;
+  font-weight: bold;
+}

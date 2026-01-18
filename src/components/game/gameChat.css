@@ -1,0 +1,37 @@
+.chatPanel {
+  display: flex;
+  flex-direction: column;
+}
+
+.messagesContainer {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.chatPanel {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  position: absolute;
+  right: 20px;
+  top: 100px;
+  width: 400px;
+  height: 700px;
+  color: white;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.playerName {
+  color: #ff0000;
+  font-weight: bold;
+}
+
+.playerText {
+  color: #90caf9;
+}
+
+.systemText {
+  color: #00c407;
+}
