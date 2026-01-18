@@ -1,3 +1,0 @@
-app = "app-snowy-bird-3663"
-[http_service]
-  internal_port = 3001
